@@ -18,3 +18,7 @@ If cannot be stopped by above use
 ps -ax | grep cassandra
 pkill <p_num>
 ```
+For working with cassandra, you need a query shell which you can install via pip
+```
+pip install cql
+```
